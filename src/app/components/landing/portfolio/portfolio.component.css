@@ -63,7 +63,15 @@
 .brand-copy strong {
   font-size: 0.78rem;
   font-weight: 750;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.brand-copy strong span {
+  color: #38bdf8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.68rem;
+  text-transform: lowercase;
 }
 
 .brand-copy small {
@@ -206,16 +214,6 @@
   margin-top: 0.25rem;
   border: 1px solid rgba(56, 189, 248, 0.22);
   color: #bae6fd;
-}
-
-@media (max-width: 380px) {
-  .brand-copy strong {
-    font-size: 0.7rem;
-  }
-
-  .brand-copy small {
-    font-size: 0.58rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
