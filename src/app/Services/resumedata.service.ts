@@ -40,7 +40,7 @@ export class ResumeDataService {
       {
         title: 'Software Engineering Intern',
         company: 'University of the Western Cape',
-        period: 'December 2025 - Present',
+        period: 'December 2025 - December 2026',
         location: 'City of Cape Town, Western Cape, South Africa',
         workArrangement: 'Hybrid',
         status: 'Current',

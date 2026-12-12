@@ -23,7 +23,7 @@ export class ResumeViewComponent implements OnInit {
     private router: Router,
     private sanitizer: DomSanitizer
   ) {
-    this.pdfSrc = this.sanitizer.bypassSecurityTrustResourceUrl('assets/Resume_ANyakatya.pdf');
+    this.pdfSrc = this.sanitizer.bypassSecurityTrustResourceUrl('assets/Abongile_Nyakatya_Resume.pdf');
   }
 
   ngOnInit(): void {

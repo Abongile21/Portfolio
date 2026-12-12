@@ -10,6 +10,8 @@ import { HttpClient, HttpHeaders } from '@angular/common/http';
 export class ContactMeComponent {
   showModal = false;
   isSubmitting = false;
+  submittedName = '';
+  submittedEmail = '';
   
   constructor(private http: HttpClient) {}
   
@@ -19,7 +21,11 @@ export class ContactMeComponent {
       
       // Replace 'YOUR_FORM_ID' with your actual Formspree form ID
       const url = 'https://formspree.io/f/xdknopkz';
-      const formData = form.value;
+      const formData = {
+        ...form.value,
+        _replyto: form.value.email,
+        _subject: `Portfolio enquiry from ${form.value.name}`
+      };
       
       // Set headers to ensure proper content type
       const headers = new HttpHeaders({
@@ -33,6 +39,8 @@ export class ContactMeComponent {
       this.http.post(url, formData, { headers }).subscribe({
         next: (response) => {
           console.log('Success response:', response);
+          this.submittedName = formData.name;
+          this.submittedEmail = formData.email;
           this.showModal = true; // Show success modal
           form.reset(); // Reset the form
           this.isSubmitting = false;
