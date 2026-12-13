@@ -5,8 +5,8 @@ import { Injectable } from '@angular/core';
 })
 export class ResumeDataService {
   private resumeData = {
-    name: 'ABONGILE',
-    title: 'FULL-STACK DEVELOPER',
+    name: 'ABONGILE NYAKATYA',
+    title: 'FULL-STACK SOFTWARE ENGINEER',
     contact: {
       phone: '074-915-8949',
       email: 'abongiletheo00@gmail.com',

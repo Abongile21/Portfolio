@@ -77,6 +77,35 @@
   animation: status-pulse 2s ease-in-out infinite;
 }
 
+.profile-console {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.25rem;
+  border-left: 2px solid rgba(56, 189, 248, 0.7);
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.09), transparent);
+  padding: 0.65rem 0.8rem;
+  color: #94a3b8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  text-align: left;
+}
+
+.profile-console b {
+  color: #c084fc;
+}
+
+.profile-console em {
+  color: #7dd3fc;
+  font-style: normal;
+}
+
+.profile-console-caret {
+  flex: 0 0 auto;
+  width: 0.38rem;
+  height: 0.9rem;
+}
+
 .hero-system-line {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -135,6 +164,20 @@
 
 :host-context(html[data-theme='light']) .profile-stat strong {
   color: #075985;
+}
+
+:host-context(html[data-theme='light']) .profile-console {
+  border-left-color: #0284c7;
+  background: linear-gradient(90deg, rgba(224, 242, 254, 0.9), transparent);
+  color: #475569;
+}
+
+:host-context(html[data-theme='light']) .profile-console b {
+  color: #7e22ce;
+}
+
+:host-context(html[data-theme='light']) .profile-console em {
+  color: #0369a1;
 }
 
 :host-context(html[data-theme='light']) .hero-system-line {

@@ -48,7 +48,7 @@
   background: linear-gradient(145deg, rgba(14, 165, 233, 0.3), rgba(15, 23, 42, 0.75));
   color: #bae6fd;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.04em;
 }
@@ -61,9 +61,9 @@
 }
 
 .brand-copy strong {
-  font-size: 0.78rem;
-  font-weight: 750;
-  letter-spacing: 0.08em;
+  font-size: 0.86rem;
+  font-weight: 850;
+  letter-spacing: 0.045em;
   text-transform: uppercase;
 }
 
