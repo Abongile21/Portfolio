@@ -100,6 +100,22 @@ export class DeveloperModeComponent implements AfterViewInit {
         this.output.push(arg || '');
         break;
 
+      case 'status':
+        this.output.push('STATUS: OPEN TO WORK');
+        this.output.push('Actively seeking full-time, graduate, junior, and software engineering roles.');
+        this.output.push('Roles needed ASAP.');
+        this.output.push('For opportunities, send an email with: mail');
+        break;
+
+      case 'mail':
+        this.output.push('Opening a new Gmail tab...');
+        window.open(
+          'https://mail.google.com/mail/?view=cm&fs=1&to=abongiletheo00@gmail.com&su=Career%20Opportunity%20for%20Abongile%20Nyakatya&body=Hi%20Abongile%2C%0A%0AI%20would%20like%20to%20discuss%20a%20software%20engineering%20opportunity%20with%20you.%0A%0ACompany%20name%3A%20%0AJob%20title%3A%20%0AEmployment%20type%3A%20%0ALocation%20or%20remote%20arrangement%3A%20%0AKey%20responsibilities%3A%20%0AApplication%20deadline%3A%20%0A%0AKind%20regards%2C%0A',
+          '_blank',
+          'noopener,noreferrer'
+        );
+        break;
+
       default:
         this.output.push(`bash: ${command}: command not found. Please start with ls to list all sections then 'cd "[section name]"' to view .`);
         if (this.plays === 1) {
@@ -159,6 +175,8 @@ export class DeveloperModeComponent implements AfterViewInit {
     this.output.push('cat <section>     - View info about a section');
     this.output.push('pwd               - Show current directory');
     this.output.push('echo <text>       - Print text to the terminal');
+    this.output.push('status            - Show current job-search status');
+    this.output.push('mail              - Write to Abongile in a new Gmail tab');
     this.output.push('clear             - Clear terminal screen');
     this.output.push('help              - Show this help message');
     this.output.push('exit              - Exit Developer Mode');
