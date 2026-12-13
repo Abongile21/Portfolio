@@ -17,4 +17,17 @@
 	}
 </button>
 
+@if (showThemeNotice) {
+<div class="theme-notice" role="status" aria-live="polite">
+	<div class="theme-notice-icon" aria-hidden="true">
+		{{ darkMode ? '◐' : '◑' }}
+	</div>
+	<div>
+		<strong>{{ darkMode ? 'Dark mode active' : 'Light mode active' }}</strong>
+		<span>Default: dark · Switch anytime with the mode button.</span>
+	</div>
+	<button type="button" class="theme-notice-close" (click)="closeThemeNotice()" aria-label="Close theme notice">&times;</button>
+</div>
+}
+
 <router-outlet></router-outlet>

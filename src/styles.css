@@ -318,6 +318,33 @@ html[data-theme='light'] .resume-view {
 		#e2e8f0;
 }
 
+html[data-theme='light'] body {
+	background:
+		radial-gradient(circle at 8% 5%, rgba(14, 165, 233, 0.08), transparent 30rem),
+		radial-gradient(circle at 92% 92%, rgba(37, 99, 235, 0.06), transparent 28rem),
+		#f8fafc;
+}
+
+html[data-theme='light'] .section-shell {
+	background:
+		radial-gradient(circle at 100% 0, rgba(14, 165, 233, 0.08), transparent 22rem),
+		rgba(255, 255, 255, 0.96);
+	border-color: rgba(2, 132, 199, 0.16);
+	box-shadow: 0 24px 70px -44px rgba(15, 58, 91, 0.32);
+}
+
+html[data-theme='light'] .hero-system-line,
+html[data-theme='light'] .profile-console {
+	background: rgba(248, 250, 252, 0.82);
+}
+
+html[data-theme='light'] .theme-toggle {
+	border-color: rgba(2, 132, 199, 0.28);
+	background: rgba(255, 255, 255, 0.94);
+	color: #0369a1;
+	box-shadow: 0 12px 30px -18px rgba(15, 58, 91, 0.38);
+}
+
 .landing-shell {
 	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
@@ -975,6 +1002,26 @@ html[data-theme='light'] .portfolio-shell .portfolio-nav .brand {
 }
 
 html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-copy small {
+	color: #64748b;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav {
+	background-image: linear-gradient(90deg, rgba(14, 165, 233, 0.06), transparent 42%, rgba(37, 99, 235, 0.04));
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link {
+	color: #475569;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link:hover,
+html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active {
+	border-color: rgba(2, 132, 199, 0.14);
+	background: rgba(224, 242, 254, 0.78);
+	color: #075985;
+}
+
+html[data-theme='light'] .portfolio-shell .nav-status {
+	border-right-color: rgba(2, 132, 199, 0.14);
 	color: #64748b;
 }
 

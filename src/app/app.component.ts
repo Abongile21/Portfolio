@@ -10,6 +10,8 @@ import { GoogleAnalyticsService } from 'ngx-google-analytics';
 })
 export class AppComponent implements OnInit {
   darkMode = true;
+  showThemeNotice = false;
+  private themeNoticeTimer?: ReturnType<typeof window.setTimeout>;
 
   constructor(
     private router: Router,
@@ -33,12 +35,32 @@ export class AppComponent implements OnInit {
       ? storedTheme === 'dark'
       : true;
     this.applyTheme();
+    this.displayThemeNotice();
   }
 
   toggleDarkMode(): void {
     this.darkMode = !this.darkMode;
     localStorage.setItem('portfolio-theme', this.darkMode ? 'dark' : 'light');
     this.applyTheme();
+    this.displayThemeNotice();
+  }
+
+  closeThemeNotice(): void {
+    if (this.themeNoticeTimer) {
+      window.clearTimeout(this.themeNoticeTimer);
+      this.themeNoticeTimer = undefined;
+    }
+    this.showThemeNotice = false;
+  }
+
+  private displayThemeNotice(): void {
+    if (this.themeNoticeTimer) {
+      window.clearTimeout(this.themeNoticeTimer);
+    }
+    this.showThemeNotice = true;
+    this.themeNoticeTimer = window.setTimeout(() => {
+      this.showThemeNotice = false;
+    }, 3500);
   }
 
   private applyTheme(): void {
