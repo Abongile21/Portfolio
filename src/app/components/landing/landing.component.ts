@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -6,9 +6,29 @@ import { Router } from '@angular/router';
   standalone: false,
   templateUrl: './landing.component.html'
 })
-export class LandingComponent {
+export class LandingComponent implements OnInit, OnDestroy {
+  readonly roles = [
+    'Software Engineer',
+    'Full-Stack Developer',
+    'Angular Developer',
+    '.NET Developer'
+  ];
+  currentRoleIndex = 0;
+  private roleRotationTimer?: ReturnType<typeof setInterval>;
 
   constructor(private router: Router) { }
+
+  ngOnInit(): void {
+    this.roleRotationTimer = setInterval(() => {
+      this.currentRoleIndex = (this.currentRoleIndex + 1) % this.roles.length;
+    }, 3000);
+  }
+
+  ngOnDestroy(): void {
+    if (this.roleRotationTimer !== undefined) {
+      clearInterval(this.roleRotationTimer);
+    }
+  }
 
   viewAsDeveloper() {
     
