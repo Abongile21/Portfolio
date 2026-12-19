@@ -20,4 +20,15 @@ describe('EducationComponent', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should automatically show the completed software development certificate and topics', () => {
+    const educationText = fixture.nativeElement.textContent;
+
+    expect(educationText).toContain('Certificate in Software Development');
+    expect(educationText).toContain('March 2025 - January 2026');
+    expect(educationText).toContain('Completed');
+    expect(educationText).toContain('.NET MAUI');
+    expect(educationText).toContain('ASP.NET Core');
+    expect(educationText).toContain('Microsoft Azure');
+  });
 });

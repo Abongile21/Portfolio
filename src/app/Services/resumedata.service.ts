@@ -52,7 +52,12 @@ export class ResumeDataService {
         school: 'University of the Western Cape',
         degree: 'Certificate in Software Development',
         period: 'March 2025 - January 2026',
-        status: 'complete'
+        status: 'Completed',
+        details: [
+          'Studied Microsoft Azure fundamentals for cloud-hosted applications.',
+          'Learned .NET MAUI for building cross-platform applications.',
+          'Learned ASP.NET Core for building web applications and APIs.'
+        ]
       },
       {
         school: 'UCT GSB Solution Space',
