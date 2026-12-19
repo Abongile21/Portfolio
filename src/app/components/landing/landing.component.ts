@@ -8,7 +8,8 @@ import { Router } from '@angular/router';
 })
 export class LandingComponent implements OnInit, OnDestroy {
   readonly roles = [
-    'Software Engineer',
+    'Graduate Software Engineer',
+    'Junior Software Engineer',
     'Full-Stack Developer',
     'Angular Developer',
     '.NET Developer'
