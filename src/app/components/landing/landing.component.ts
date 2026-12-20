@@ -1,5 +1,6 @@
 import { Component, OnDestroy, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { ResumeDataService } from '../../Services/resumedata.service';
 
 @Component({
   selector: 'app-landing',
@@ -7,19 +8,17 @@ import { Router } from '@angular/router';
   templateUrl: './landing.component.html'
 })
 export class LandingComponent implements OnInit, OnDestroy {
-  readonly roles = [
-    'Graduate Software Engineer',
-    'Junior Software Engineer',
-    'Full-Stack Developer',
-    'Angular Developer',
-    '.NET Developer'
-  ];
+  roles: readonly string[] = [];
   currentRoleIndex = 0;
   private roleRotationTimer?: ReturnType<typeof setInterval>;
 
-  constructor(private router: Router) { }
+  constructor(
+    private router: Router,
+    private resumeDataService: ResumeDataService
+  ) { }
 
   ngOnInit(): void {
+    this.roles = this.resumeDataService.seekingRoles;
     this.roleRotationTimer = setInterval(() => {
       this.currentRoleIndex = (this.currentRoleIndex + 1) % this.roles.length;
     }, 3000);

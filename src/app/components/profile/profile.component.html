@@ -14,7 +14,7 @@
         </h2>
         <h3 class="mt-4 text-2xl font-black uppercase tracking-[0.12em] text-sky-200 sm:text-3xl">
           {{ profile?.name || 'Abongile Nyakatya' }}
-          <span class="mt-1 block text-sm font-semibold tracking-[0.18em] text-sky-300/80 sm:text-base">{{ profile?.title || 'Software Engineer' }}</span>
+          <span class="mt-1 block text-sm font-semibold tracking-[0.18em] text-sky-300/80 sm:text-base" aria-live="polite" aria-atomic="true">{{ roles[currentRoleIndex] }}</span>
         </h3>
         <p class="mt-5 max-w-2xl text-base leading-relaxed text-base-content/80 sm:text-lg">
           Full-stack engineer focused on clean architecture, practical problem-solving, and intuitive user experiences. I turn product ideas into maintainable, secure, and production-ready applications.

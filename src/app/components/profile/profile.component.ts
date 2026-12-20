@@ -1,5 +1,5 @@
 // profile.component.ts
-import { Component, ElementRef, OnInit } from '@angular/core';
+import { Component, ElementRef, OnDestroy, OnInit } from '@angular/core';
 import { ResumeDataService } from '../../Services/resumedata.service';
 
 @Component({
@@ -8,8 +8,11 @@ import { ResumeDataService } from '../../Services/resumedata.service';
   templateUrl: './profile.component.html',
   styleUrls: ['./profile.component.css']
 })
-export class ProfileComponent implements OnInit {
+export class ProfileComponent implements OnInit, OnDestroy {
   profile: any;
+  roles: readonly string[] = [];
+  currentRoleIndex = 0;
+  private roleRotationTimer?: ReturnType<typeof setInterval>;
 
   constructor(
     private resumeDataService: ResumeDataService,
@@ -18,6 +21,16 @@ export class ProfileComponent implements OnInit {
 
   ngOnInit(): void {
     this.profile = this.resumeDataService.getResumeData();
+    this.roles = this.resumeDataService.seekingRoles;
+    this.roleRotationTimer = setInterval(() => {
+      this.currentRoleIndex = (this.currentRoleIndex + 1) % this.roles.length;
+    }, 3000);
+  }
+
+  ngOnDestroy(): void {
+    if (this.roleRotationTimer !== undefined) {
+      clearInterval(this.roleRotationTimer);
+    }
   }
 
   scrollToSection(sectionId: string): void {

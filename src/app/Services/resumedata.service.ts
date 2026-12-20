@@ -4,6 +4,29 @@ import { Injectable } from '@angular/core';
   providedIn: 'root'
 })
 export class ResumeDataService {
+  readonly seekingRoles = [
+    'Graduate Software Engineer',
+    'Junior Software Engineer',
+    'Software Engineer',
+    'Graduate Software Developer',
+    'Junior Software Developer',
+    'Full-Stack Developer',
+    'Full-Stack Software Engineer',
+    'Frontend Developer',
+    'Backend Developer',
+    'Web Developer',
+    'Application Developer',
+    'API Developer',
+    'Angular Developer',
+    'TypeScript Developer',
+    '.NET Developer',
+    'ASP.NET Core Developer',
+    'C# Developer',
+    '.NET MAUI Developer',
+    'Cloud Application Developer',
+    'Software Engineering Intern'
+  ];
+
   private resumeData = {
     name: 'ABONGILE NYAKATYA',
     title: 'FULL-STACK SOFTWARE ENGINEER',
