@@ -89,7 +89,7 @@ export class DeveloperModeComponent implements AfterViewInit {
 
       case 'exit':
         this.output.push('Exiting Developer Mode...');
-        setTimeout(() => this.router.navigate(['/portfolio']), 1000);
+        setTimeout(() => this.closeDeveloperMode(), 1000);
         break;
 
       case 'pwd':
@@ -146,7 +146,9 @@ export class DeveloperModeComponent implements AfterViewInit {
     if (this.sections[section]) {
       this.activeTab = section;
       this.output.push(`Changed directory to /${section}`);
-      if (section === 'resume') this.router.navigate(['/resume-view']);
+      if (section === 'resume') {
+        window.open(`${window.location.origin}${window.location.pathname}#/resume-view`, '_blank', 'noopener,noreferrer');
+      }
     } else {
       this.output.push(`bash: cd: ${section}: No such directory`);
     }
@@ -185,6 +187,20 @@ export class DeveloperModeComponent implements AfterViewInit {
 
   clearTerminal() {
     this.output = [];
+  }
+
+  closeDeveloperMode(): void {
+    window.close();
+
+    window.setTimeout(() => {
+      if (!window.closed) {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          this.router.navigate(['/portfolio']);
+        }
+      }
+    }, 100);
   }
 
   private hasMoreContent(element?: HTMLElement): boolean {

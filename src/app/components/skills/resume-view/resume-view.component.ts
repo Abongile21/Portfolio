@@ -55,7 +55,17 @@ export class ResumeViewComponent implements OnInit {
   }
 
   goBack(): void {
-    this.router.navigate(['/portfolio']);
+    window.close();
+
+    window.setTimeout(() => {
+      if (!window.closed) {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          this.router.navigate(['/portfolio']);
+        }
+      }
+    }, 100);
   }
 
   toggleFullscreen(): void {
