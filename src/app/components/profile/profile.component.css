@@ -36,6 +36,11 @@
   text-transform: uppercase;
 }
 
+.hero-name-kicker::before {
+  content: "> ";
+  color: #38bdf8;
+}
+
 .hero-name {
   margin-top: 0.55rem;
   color: #e5f1ff;

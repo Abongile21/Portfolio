@@ -44,8 +44,10 @@
 
 	body {
 		background:
-			radial-gradient(circle at top left, rgba(56, 189, 248, 0.09), transparent 30%),
-			radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.08), transparent 28%),
+			radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.12), transparent 24rem),
+			radial-gradient(circle at 88% 70%, rgba(37, 99, 235, 0.1), transparent 28rem),
+			repeating-linear-gradient(90deg, transparent 0, transparent 63px, rgba(125, 211, 252, 0.018) 64px),
+			repeating-linear-gradient(0deg, transparent 0, transparent 63px, rgba(125, 211, 252, 0.018) 64px),
 			var(--app-bg);
 		color: var(--app-text);
 		font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -426,6 +428,38 @@ html[data-theme='light'] .landing-command-keyword {
 }
 
 @layer components {
+	.portfolio-shell::after {
+		position: fixed;
+		z-index: 90;
+		inset: 0;
+		background: linear-gradient(180deg, transparent 0, rgba(125, 211, 252, 0.018) 50%, transparent 100%);
+		background-size: 100% 7px;
+		content: "";
+		opacity: 0.28;
+		pointer-events: none;
+	}
+
+	.portfolio-shell .section-shell {
+		border-radius: 1.25rem;
+		background:
+			linear-gradient(135deg, rgba(14, 165, 233, 0.055), transparent 38%),
+			rgba(3, 8, 18, 0.82);
+		box-shadow:
+			0 28px 70px -38px rgba(14, 165, 233, 0.7),
+			inset 0 1px 0 rgba(186, 230, 253, 0.06);
+	}
+
+	.portfolio-shell .section-title {
+		font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+		letter-spacing: 0.12em;
+	}
+
+	.portfolio-shell .hero-pill {
+		border-radius: 0.35rem;
+		font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+		letter-spacing: 0.14em;
+	}
+
 	.glass-panel {
 		@apply rounded-[1.75rem] border border-sky-400/20 bg-black/75 backdrop-blur-xl;
 		box-shadow: 0 20px 45px -20px rgba(14, 165, 233, 0.35);
