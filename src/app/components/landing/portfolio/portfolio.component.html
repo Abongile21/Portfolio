@@ -21,8 +21,8 @@
       </div>
 
       <div class="nav-actions hidden items-center gap-1.5 md:flex">
-        <a routerLink="/resume-view" class="nav-resume interactive focus-ring">Resume</a>
-        <a href="assets/Abongile_Nyakatya_Resume.pdf" download="Abongile-Nyakatya-CV.pdf" class="nav-cv">CV</a>
+        <a routerLink="/resume-view" target="_blank" rel="noopener" class="nav-resume interactive focus-ring">Resume</a>
+        <a routerLink="/developer-mode" target="_blank" rel="noopener" class="nav-resume interactive focus-ring">Dev Mode</a>
       </div>
 
       <button
@@ -56,8 +56,8 @@
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'experience'" [attr.aria-current]="activeSection === 'experience' ? 'location' : null" (click)="scrollToElement('experience')">Work</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'projects'" [attr.aria-current]="activeSection === 'projects' ? 'location' : null" (click)="scrollToElement('projects')">Projects</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'contact-me'" [attr.aria-current]="activeSection === 'contact-me' ? 'location' : null" (click)="scrollToElement('contact-me')">Contact</button>
-        <a routerLink="/resume-view" class="mobile-nav-link" (click)="closeMenu()">View Resume</a>
-        <a href="assets/Abongile_Nyakatya_Resume.pdf" download="Abongile-Nyakatya-CV.pdf" class="mobile-nav-link mobile-dev-link">Download CV</a>
+        <a routerLink="/resume-view" target="_blank" rel="noopener" class="mobile-nav-link" (click)="closeMenu()">Resume</a>
+        <a routerLink="/developer-mode" target="_blank" rel="noopener" class="mobile-nav-link mobile-dev-link" (click)="closeMenu()">Dev Mode</a>
       </div>
     </div>
   </nav>
