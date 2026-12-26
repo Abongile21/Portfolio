@@ -5,24 +5,13 @@
   </div>
 
   <nav
-    class="portfolio-nav fixed left-1/2 top-3 z-50 w-[calc(100%-1.5rem)] max-w-[82rem] -translate-x-1/2 rounded-2xl border border-sky-300/15 bg-slate-950/85 px-3 py-2 shadow-[0_20px_50px_-20px_rgba(14,165,233,0.45)] backdrop-blur-xl sm:px-4"
+    class="portfolio-nav fixed left-1/2 top-3 z-50 w-[calc(100%-1.5rem)] max-w-[52rem] -translate-x-1/2 rounded-full border border-sky-300/15 bg-slate-950/85 px-3 py-2 shadow-[0_20px_50px_-20px_rgba(14,165,233,0.45)] backdrop-blur-xl sm:px-4"
     [class.menu-open]="isMenuOpen"
     aria-label="Primary navigation">
     <div class="nav-toolbar flex min-h-12 items-center justify-between gap-3">
-      <a
-        routerLink="/"
-        class="brand interactive focus-ring"
-        [class.brand-active]="activeSection === 'profile'"
-        [attr.aria-current]="activeSection === 'profile' ? 'page' : null"
-        aria-label="Abongile Nyakatya, home">
-        <span class="brand-mark" aria-hidden="true">&gt;_</span>
-        <span class="brand-copy">
-          <strong>Abongile Nyakatya</strong>
-          <small>Software Engineer</small>
-        </span>
-      </a>
+      <button type="button" class="brand-mark brand-home hidden md:grid" (click)="scrollToElement('profile')" aria-label="Go to home">AN</button>
 
-      <div class="desktop-nav hidden items-center justify-center gap-0.5 lg:flex" aria-label="Portfolio sections">
+      <div class="desktop-nav hidden flex-1 items-center justify-center gap-0.5 md:flex" aria-label="Portfolio sections">
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'about'" [attr.aria-current]="activeSection === 'about' ? 'location' : null" (click)="scrollToElement('about')">About</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'skills'" [attr.aria-current]="activeSection === 'skills' ? 'location' : null" (click)="scrollToElement('skills')">Skills</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'education'" [attr.aria-current]="activeSection === 'education' ? 'location' : null" (click)="scrollToElement('education')">Education</button>
@@ -31,16 +20,15 @@
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'contact-me'" [attr.aria-current]="activeSection === 'contact-me' ? 'location' : null" (click)="scrollToElement('contact-me')">Contact</button>
       </div>
 
-      <div class="hidden items-center gap-1.5 lg:flex">
-        <span class="nav-status" title="Actively looking for software engineering roles ASAP"><i></i><b>Roles ASAP</b></span>
-        <a routerLink="/resume-view" routerLinkActive="nav-link-active" ariaCurrentWhenActive="page" class="resume-link interactive focus-ring">Resume</a>
-        <a routerLink="/developer-mode" routerLinkActive="nav-link-active" ariaCurrentWhenActive="page" class="dev-mode-link interactive-lift focus-ring">Dev Mode</a>
+      <div class="nav-actions hidden items-center gap-1.5 md:flex">
+        <a routerLink="/resume-view" class="nav-resume interactive focus-ring">Resume</a>
+        <a href="assets/Abongile_Nyakatya_Resume.pdf" download="Abongile-Nyakatya-CV.pdf" class="nav-cv">CV</a>
       </div>
 
       <button
         #hamburger
         type="button"
-        class="menu-toggle interactive focus-ring flex lg:hidden"
+        class="menu-toggle interactive focus-ring flex md:hidden"
         (click)="toggleMenu()"
         [attr.aria-label]="isMenuOpen ? 'Close navigation' : 'Open navigation'"
         [attr.aria-expanded]="isMenuOpen"
@@ -59,7 +47,7 @@
       </button>
     </div>
 
-    <div #navLinks id="primary-mobile-navigation" class="mobile-nav lg:hidden" [class.hidden]="!isMenuOpen">
+    <div #navLinks id="primary-mobile-navigation" class="mobile-nav md:hidden" [class.hidden]="!isMenuOpen">
       <div class="mobile-nav-grid grid grid-cols-2 gap-1 py-3">
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'profile'" [attr.aria-current]="activeSection === 'profile' ? 'location' : null" (click)="scrollToElement('profile')">Home</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'about'" [attr.aria-current]="activeSection === 'about' ? 'location' : null" (click)="scrollToElement('about')">About</button>
@@ -68,8 +56,8 @@
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'experience'" [attr.aria-current]="activeSection === 'experience' ? 'location' : null" (click)="scrollToElement('experience')">Work</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'projects'" [attr.aria-current]="activeSection === 'projects' ? 'location' : null" (click)="scrollToElement('projects')">Projects</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'contact-me'" [attr.aria-current]="activeSection === 'contact-me' ? 'location' : null" (click)="scrollToElement('contact-me')">Contact</button>
-        <a routerLink="/resume-view" routerLinkActive="nav-link-active" ariaCurrentWhenActive="page" class="mobile-nav-link" (click)="closeMenu()">Resume</a>
-        <a routerLink="/developer-mode" routerLinkActive="nav-link-active" ariaCurrentWhenActive="page" class="mobile-nav-link mobile-dev-link" (click)="closeMenu()">Dev Mode</a>
+        <a routerLink="/resume-view" class="mobile-nav-link" (click)="closeMenu()">View Resume</a>
+        <a href="assets/Abongile_Nyakatya_Resume.pdf" download="Abongile-Nyakatya-CV.pdf" class="mobile-nav-link mobile-dev-link">Download CV</a>
       </div>
     </div>
   </nav>

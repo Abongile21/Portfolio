@@ -1,64 +1,34 @@
-<div class="mx-auto w-full max-w-7xl px-2 py-4 sm:px-6 lg:px-8">
-  <div class="section-shell relative overflow-hidden">
-    <div class="accent-glow"></div>
-    <div class="relative grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
-      <div class="animate-fade-up text-center lg:text-left">
-        <span class="hero-pill"><span class="hero-status-dot" aria-hidden="true"></span>OPEN_TO_WORK</span>
-        <div class="recruiter-banner" role="status" aria-label="Actively looking for employment">
-          <span class="recruiter-banner-label">CURRENTLY SEEKING</span>
-          <strong>Full-time · Graduate · Junior Software Engineering Roles</strong>
-          <span class="recruiter-banner-date">Roles Needed ASAP</span>
-        </div>
-        <h2 class="mt-5 text-4xl font-black leading-tight text-slate-100 sm:text-5xl">
-          TURNING IDEAS INTO <span class="text-sky-300">SHIP-READY SOFTWARE.</span>
-        </h2>
-        <h3 class="mt-4 text-2xl font-black uppercase tracking-[0.12em] text-sky-200 sm:text-3xl">
-          {{ profile?.name || 'Abongile Nyakatya' }}
-          <span class="mt-1 block text-sm font-semibold tracking-[0.18em] text-sky-300/80 sm:text-base" aria-live="polite" aria-atomic="true">{{ roles[currentRoleIndex] }}</span>
-        </h3>
-        <p class="mt-5 max-w-2xl text-base leading-relaxed text-base-content/80 sm:text-lg">
-          Full-stack engineer focused on clean architecture, practical problem-solving, and intuitive user experiences. I turn product ideas into maintainable, secure, and production-ready applications.
-        </p>
-        <div class="profile-console" aria-label="Developer console summary">
-          <span><b>const</b> availability = <em>"Seeking roles ASAP"</em>;</span>
-          <span class="profile-console-caret" aria-hidden="true"></span>
-        </div>
-        <div class="hero-system-line" aria-label="Developer profile status">
-          <span><b>stack</b> angular / dotnet</span>
-          <span><b>mode</b> build</span>
-          <span><b>availability</b> asap</span>
-        </div>
-        <div class="mt-6 grid grid-cols-3 gap-2 sm:gap-3">
-          <div class="profile-stat">
-            <strong>Seeking Roles ASAP</strong>
-            <span>open to work</span>
-          </div>
-          <div class="profile-stat">
-            <strong>.NET / C#</strong>
-            <span>modern apps</span>
-          </div>
-          <div class="profile-stat">
-            <strong>Cape Town</strong>
-            <span>remote-friendly</span>
-          </div>
-        </div>
-        <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-          <button type="button" class="btn btn-info interactive-lift focus-ring" (click)="scrollToSection('projects')">git checkout work</button>
-          <button type="button" routerLink="/resume-view" class="btn btn-outline btn-info interactive-lift focus-ring">view resume</button>
-          <button type="button" class="btn btn-outline btn-info interactive-lift focus-ring" (click)="scrollToSection('contact-me')">discuss opportunity</button>
-        </div>
-      </div>
+<div class="hero-cosmos mx-auto w-full max-w-6xl px-2 py-4 sm:px-6 lg:px-8">
+  <div class="hero-nebula" aria-hidden="true"></div>
+  <div class="hero-orbit hero-orbit-a" aria-hidden="true"></div>
+  <div class="hero-orbit hero-orbit-b" aria-hidden="true"></div>
 
-      <div class="flex justify-center lg:justify-end">
-        <div class="rotating-border-container animate-fade-up">
-          <img src="../../../assets/DSC_5896-min.png" alt="Profile Image" class="profile-image w-72 h-72 rounded-full object-cover soft-ring">
-          <div class="rotating-belt">
-            <div class="particle p1"></div>
-            <div class="particle p2"></div>
-            <div class="particle p3"></div>
-            <div class="particle p4"></div>
-          </div>
-        </div>
+  <div class="hero-layout relative grid items-center gap-8 md:grid-cols-[1fr_0.78fr]">
+    <div class="hero-copy animate-fade-up text-center md:text-left">
+      <span class="hero-name-kicker">Full-Stack Software Engineer</span>
+      <h1 class="hero-name">{{ profile?.name || 'Abongile Nyakatya' }}</h1>
+      <p class="hero-role" aria-live="polite" aria-atomic="true">{{ roles[currentRoleIndex] }}</p>
+      <p class="hero-description">
+        I build responsive web and cross-platform applications—from intuitive Angular interfaces to reliable APIs and cloud-connected services.
+      </p>
+      <div class="hero-actions">
+        <a href="assets/Abongile_Nyakatya_Resume.pdf" download="Abongile-Nyakatya-CV.pdf" class="hero-primary">
+          Download CV
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" />
+          </svg>
+        </a>
+        <a routerLink="/resume-view" class="hero-secondary">View Resume</a>
+        <button type="button" class="hero-secondary" (click)="scrollToSection('projects')">View Projects</button>
+      </div>
+    </div>
+
+    <div class="hero-portrait-wrap flex justify-center md:justify-end">
+      <div class="hero-portrait animate-fade-up">
+        <span class="portrait-dot portrait-dot-a" aria-hidden="true"></span>
+        <span class="portrait-dot portrait-dot-b" aria-hidden="true"></span>
+        <span class="portrait-ring" aria-hidden="true"></span>
+        <img src="../../../assets/DSC_5896-min.png" alt="Abongile Nyakatya" class="profile-image">
       </div>
     </div>
   </div>

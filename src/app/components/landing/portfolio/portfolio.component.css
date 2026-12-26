@@ -1,9 +1,10 @@
 
 .portfolio-shell {
   background:
-    linear-gradient(180deg, rgba(2, 6, 23, 0.08), rgba(2, 6, 23, 0.45)),
-    repeating-linear-gradient(90deg, transparent 0, transparent 79px, rgba(125, 211, 252, 0.025) 80px),
-    repeating-linear-gradient(0deg, transparent 0, transparent 79px, rgba(125, 211, 252, 0.025) 80px);
+    radial-gradient(circle at 82% 10%, rgba(29, 78, 216, 0.16), transparent 24rem),
+    radial-gradient(circle at 12% 38%, rgba(14, 165, 233, 0.09), transparent 22rem),
+    linear-gradient(180deg, #050b1c 0%, #071126 54%, #050a18 100%);
+  background-attachment: fixed;
 }
 
 .portfolio-section {
@@ -292,4 +293,72 @@
   .portfolio-nav .mobile-nav-link {
     transition: none;
   }
+}
+
+.brand-home {
+  border: 1px solid rgba(125, 211, 252, 0.32);
+  color: #dff5ff;
+  cursor: pointer;
+}
+
+.nav-cv {
+  min-width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.1);
+  color: #dff5ff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.nav-cv:hover {
+  border-color: rgba(125, 211, 252, 0.68);
+  background: rgba(14, 165, 233, 0.18);
+}
+
+.nav-resume {
+  min-height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  color: #d8effc;
+  font-size: 0.72rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.nav-resume:hover,
+.nav-resume.nav-link-active {
+  background: rgba(125, 211, 252, 0.09);
+  color: #effaff;
+}
+
+.portfolio-nav {
+  max-width: 46rem;
+  border-radius: 999px;
+  background: rgba(7, 14, 31, 0.82);
+  box-shadow: 0 18px 45px -24px rgba(14, 165, 233, 0.42), inset 0 1px 0 rgba(186, 230, 253, 0.08);
+}
+
+.portfolio-nav .nav-link {
+  border-radius: 999px;
+  font-size: 0.7rem;
+  text-transform: none;
+}
+
+.portfolio-nav .nav-link-active {
+  border-color: rgba(186, 230, 253, 0.32);
+  background: rgba(186, 230, 253, 0.12);
+  color: #effaff;
+}
+
+.portfolio-section {
+  border: 0;
 }
