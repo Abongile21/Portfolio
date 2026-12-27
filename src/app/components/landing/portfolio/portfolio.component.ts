@@ -1,6 +1,7 @@
 import { AfterViewInit, Component, OnDestroy, OnInit, Renderer2, ElementRef, ViewChild } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs/operators';
+import { InteractionSoundService } from '../../../Services/interaction-sound.service';
 
 @Component({
   selector: 'app-portfolio',
@@ -12,7 +13,6 @@ export class PortfolioComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('navLinks') navLinks!: ElementRef;
   @ViewChild('hamburger') hamburger!: ElementRef;
 
-  private audio: HTMLAudioElement;
   private sectionObserver?: IntersectionObserver;
   isMenuOpen = false;
   activeSection = 'profile';
@@ -20,11 +20,9 @@ export class PortfolioComponent implements OnInit, AfterViewInit, OnDestroy {
   constructor(
     private router: Router,
     private renderer: Renderer2,
-    private el: ElementRef
-  ) {
-    this.audio = new Audio('assets/sound1.mp3');
-    this.audio.volume = 0.04;
-  }
+    private el: ElementRef,
+    private interactionSound: InteractionSoundService
+  ) {}
 
   ngOnInit(): void {
     this.router.events.pipe(
@@ -101,6 +99,6 @@ export class PortfolioComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   playSound(): void {
-    this.audio.play();
+    this.interactionSound.play();
   }
 }
