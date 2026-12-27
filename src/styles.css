@@ -121,7 +121,22 @@ html[data-theme='light'] .portfolio-shell {
 html[data-theme='light'] .portfolio-shell .portfolio-nav {
 	border-color: rgba(2, 132, 199, 0.22);
 	background-color: rgba(255, 255, 255, 0.94);
-	box-shadow: 0 16px 38px -22px rgba(15, 58, 91, 0.28);
+	box-shadow: none;
+}
+
+html[data-theme='light'] .portfolio-shell .brand-name {
+	color: #172033;
+}
+
+html[data-theme='light'] .portfolio-shell .nav-resume {
+	border-color: rgba(2, 132, 199, 0.18);
+	color: #334155;
+}
+
+html[data-theme='light'] .portfolio-shell .nav-resume:hover {
+	border-color: rgba(2, 132, 199, 0.42);
+	background: #e0f2fe;
+	color: #075985;
 }
 
 html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active {

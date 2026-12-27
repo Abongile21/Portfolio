@@ -5,22 +5,27 @@
   </div>
 
   <nav
-    class="portfolio-nav fixed left-1/2 top-3 z-50 w-[calc(100%-1.5rem)] max-w-[52rem] -translate-x-1/2 rounded-full border border-sky-300/15 bg-slate-950/85 px-3 py-2 shadow-[0_20px_50px_-20px_rgba(14,165,233,0.45)] backdrop-blur-xl sm:px-4"
+    class="portfolio-nav fixed inset-x-0 top-0 z-50 border-b border-sky-300/10 bg-slate-950/78 backdrop-blur-xl"
     [class.menu-open]="isMenuOpen"
     aria-label="Primary navigation">
-    <div class="nav-toolbar flex min-h-12 items-center justify-between gap-3">
-      <button type="button" class="brand-mark brand-home hidden md:grid" (click)="scrollToElement('profile')" aria-label="Go to home">AN</button>
+    <div class="nav-toolbar mx-auto flex h-[4.5rem] w-[calc(100%-2rem)] max-w-[73.5rem] items-center justify-between gap-5">
+      <button type="button" class="brand-mark brand-home" (click)="scrollToElement('profile')" aria-label="Go to home">
+        <span class="brand-monogram">AN</span>
+        <span class="brand-name">Abongile Nyakatya<span>.</span></span>
+      </button>
 
-      <div class="desktop-nav hidden flex-1 items-center justify-center gap-0.5 md:flex" aria-label="Portfolio sections">
+      <div class="desktop-nav hidden flex-1 items-center justify-end gap-1 md:flex" aria-label="Portfolio sections">
+        <button type="button" class="nav-link btn btn-ghost btn-sm interactive focus-ring" [class.nav-link-active]="activeSection === 'profile'" [attr.aria-current]="activeSection === 'profile' ? 'location' : null" (click)="scrollToElement('profile')">Home</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'about'" [attr.aria-current]="activeSection === 'about' ? 'location' : null" (click)="scrollToElement('about')">About</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'skills'" [attr.aria-current]="activeSection === 'skills' ? 'location' : null" (click)="scrollToElement('skills')">Skills</button>
-        <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'education'" [attr.aria-current]="activeSection === 'education' ? 'location' : null" (click)="scrollToElement('education')">Education</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'experience'" [attr.aria-current]="activeSection === 'experience' ? 'location' : null" (click)="scrollToElement('experience')">Work</button>
+        <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'education'" [attr.aria-current]="activeSection === 'education' ? 'location' : null" (click)="scrollToElement('education')">Education</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'projects'" [attr.aria-current]="activeSection === 'projects' ? 'location' : null" (click)="scrollToElement('projects')">Projects</button>
         <button type="button" class="nav-link btn btn-ghost btn-sm uppercase interactive focus-ring" [class.nav-link-active]="activeSection === 'contact-me'" [attr.aria-current]="activeSection === 'contact-me' ? 'location' : null" (click)="scrollToElement('contact-me')">Contact</button>
       </div>
 
       <div class="nav-actions hidden items-center gap-1.5 md:flex">
+        <a routerLink="/" class="nav-resume interactive focus-ring">Landing</a>
         <a routerLink="/resume-view" target="_blank" rel="noopener" class="nav-resume interactive focus-ring">Resume</a>
         <a routerLink="/developer-mode" target="_blank" rel="noopener" class="nav-resume interactive focus-ring">Dev Mode</a>
       </div>
@@ -56,6 +61,7 @@
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'experience'" [attr.aria-current]="activeSection === 'experience' ? 'location' : null" (click)="scrollToElement('experience')">Work</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'projects'" [attr.aria-current]="activeSection === 'projects' ? 'location' : null" (click)="scrollToElement('projects')">Projects</button>
         <button type="button" class="mobile-nav-link" [class.nav-link-active]="activeSection === 'contact-me'" [attr.aria-current]="activeSection === 'contact-me' ? 'location' : null" (click)="scrollToElement('contact-me')">Contact</button>
+        <a routerLink="/" class="mobile-nav-link" (click)="closeMenu()">Landing</a>
         <a routerLink="/resume-view" target="_blank" rel="noopener" class="mobile-nav-link" (click)="closeMenu()">Resume</a>
         <a routerLink="/developer-mode" target="_blank" rel="noopener" class="mobile-nav-link mobile-dev-link" (click)="closeMenu()">Dev Mode</a>
       </div>

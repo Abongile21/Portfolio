@@ -24,11 +24,9 @@
 }
 
 .portfolio-nav {
-  background-image:
-    linear-gradient(90deg, rgba(14, 165, 233, 0.06), transparent 42%, rgba(37, 99, 235, 0.06)),
-    repeating-linear-gradient(90deg, transparent 0, transparent 27px, rgba(125, 211, 252, 0.018) 28px);
-  box-shadow: 0 18px 45px -24px rgba(14, 165, 233, 0.48), inset 0 1px 0 rgba(186, 230, 253, 0.12);
-  transition: border-radius 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  background: rgba(5, 8, 18, 0.78);
+  box-shadow: none;
+  transition: border-color 180ms ease, background-color 180ms ease;
 }
 
 .portfolio-nav.menu-open {
@@ -36,31 +34,65 @@
 }
 
 .brand-mark {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.65rem;
+  border: 0;
+  background: transparent;
+  color: #e5f1ff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.brand-monogram {
   display: grid;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.35rem;
+  height: 2.35rem;
   place-items: center;
   border: 1px solid rgba(125, 211, 252, 0.38);
-  border-radius: 0.8rem;
-  background: linear-gradient(145deg, rgba(14, 165, 233, 0.3), rgba(15, 23, 42, 0.75));
-  color: #bae6fd;
+  border-radius: 0.65rem;
+  background: linear-gradient(145deg, rgba(14, 165, 233, 0.28), rgba(15, 23, 42, 0.82));
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
+}
+
+.brand-name {
+  white-space: nowrap;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-name span {
+  color: #38bdf8;
 }
 
 .portfolio-nav .nav-link {
   position: relative;
-  min-height: 2.35rem;
-  gap: 0.28rem;
-  padding: 0 0.55rem;
-  border: 1px solid transparent;
-  border-radius: 0.55rem;
+  min-height: 2.5rem;
+  padding: 0 0.58rem;
+  border: 0;
+  border-radius: 0;
   color: rgba(226, 232, 240, 0.76);
-  font-size: 0.64rem;
+  font-size: 0.69rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.portfolio-nav .nav-link::after {
+  position: absolute;
+  right: 0.58rem;
+  bottom: 0.25rem;
+  left: 0.58rem;
+  height: 2px;
+  background: transparent;
+  content: "";
+  transition: background-color 160ms ease, transform 160ms ease;
+  transform: scaleX(0.35);
 }
 
 .portfolio-nav .nav-link span {
@@ -71,8 +103,42 @@
 
 .portfolio-nav .nav-link-active {
   border-color: rgba(125, 211, 252, 0.16);
-  background: rgba(56, 189, 248, 0.1);
   color: #7dd3fc;
+}
+
+.portfolio-nav .nav-link-active::after {
+  background: #38bdf8;
+  transform: scaleX(1);
+}
+
+.portfolio-nav .nav-link:hover::after {
+  background: rgba(125, 211, 252, 0.55);
+  transform: scaleX(1);
+}
+
+.nav-actions {
+  flex: 0 0 auto;
+  margin-left: 0.35rem;
+}
+
+.nav-resume {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  border: 1px solid rgba(125, 211, 252, 0.18);
+  border-radius: 999px;
+  padding: 0 0.75rem;
+  color: #cbd5e1;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.nav-resume:hover {
+  border-color: rgba(125, 211, 252, 0.52);
+  background: rgba(56, 189, 248, 0.1);
+  color: #e0f2fe;
 }
 
 .portfolio-nav .nav-link:hover {
@@ -173,8 +239,8 @@
 }
 
 @media (max-width: 639px) {
-  .portfolio-nav {
-    top: 0.65rem;
+  .brand-name {
+    display: none;
   }
 
   .brand-copy strong {
@@ -206,7 +272,7 @@
 }
 
 .brand-home {
-  border: 1px solid rgba(125, 211, 252, 0.32);
+  border: 0;
   color: #dff5ff;
   cursor: pointer;
 }
@@ -234,14 +300,14 @@
 
 
 .portfolio-nav .nav-link {
-  border-radius: 999px;
-  font-size: 0.7rem;
+  border-radius: 0;
+  font-size: 0.69rem;
   text-transform: none;
 }
 
 .portfolio-nav .nav-link-active {
-  border-color: rgba(186, 230, 253, 0.32);
-  background: rgba(186, 230, 253, 0.12);
+  border-color: transparent;
+  background: transparent;
   color: #effaff;
 }
 
