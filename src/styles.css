@@ -351,6 +351,19 @@ html[data-theme='light'] .theme-toggle {
 	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
+.landing-shell .glass-panel {
+	border-radius: 1.5rem;
+}
+
+.landing-shell h2 {
+	text-wrap: balance;
+}
+
+.landing-shell .hero-pill {
+	max-width: 100%;
+	justify-content: center;
+}
+
 .landing-grid {
 	background-image:
 		linear-gradient(rgba(125, 211, 252, 0.055) 1px, transparent 1px),

@@ -14,7 +14,7 @@ import { ResumeViewComponent } from './components/skills/resume-view/resume-view
 import { ProjectsComponent } from './components/projects/projects.component';
 
 const routes: Routes = [
-  { path: '', component: PortfolioComponent }, 
+  { path: '', component: LandingComponent },
   { path: 'skills', component: SkillsComponent },
   { path:'resume-view', component: ResumeViewComponent},
   { path: 'about', component: AboutComponent },
