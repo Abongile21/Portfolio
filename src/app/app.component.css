@@ -85,14 +85,20 @@
 
 .theme-notice-icon {
   display: grid;
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 3rem;
+  height: 3rem;
   place-items: center;
   border: 1px solid rgba(125, 211, 252, 0.24);
-  border-radius: 0.65rem;
+  border-radius: 0.75rem;
   background: rgba(14, 165, 233, 0.12);
   color: #7dd3fc;
-  font-size: 1.15rem;
+}
+
+.theme-notice-svg {
+  display: block;
+  width: 1.55rem;
+  height: 1.55rem;
+  color: currentColor;
 }
 
 .theme-notice strong,
