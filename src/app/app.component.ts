@@ -31,9 +31,7 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     const storedTheme = localStorage.getItem('portfolio-theme');
-    this.darkMode = storedTheme
-      ? storedTheme === 'dark'
-      : true;
+    this.darkMode = storedTheme !== 'light';
     this.applyTheme();
     this.displayThemeNotice();
   }
