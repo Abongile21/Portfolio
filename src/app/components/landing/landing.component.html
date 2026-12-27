@@ -6,26 +6,9 @@
   </div>
 
   <div class="glass-panel relative z-10 w-full max-w-2xl p-7 text-center sm:p-10">
-    <div class="landing-system-row" aria-hidden="true">
-      <span>SYS.PORTFOLIO</span>
-      <span>STATUS: ONLINE</span>
-    </div>
-    <span class="hero-pill">
-      <span aria-hidden="true">ROLE::</span>
-      <span aria-live="polite" aria-atomic="true">{{ roles[currentRoleIndex] }}</span>
-    </span>
-    <h2 class="mt-5 text-4xl font-black tracking-[0.12em] text-sky-300 sm:text-5xl">ABONGILE<span class="text-sky-100"> NYAKATYA</span></h2>
-    <p class="mt-4 text-base leading-relaxed text-base-content/70">I design and build reliable web and cross-platform products — from system architecture and APIs to polished, accessible interfaces.</p>
-    <div class="landing-command" aria-label="Current availability">
-      <span class="landing-command-path">~/career</span>
-      <span class="landing-command-keyword">status</span>
-      <span>open-to-work</span>
-      <span class="landing-cursor" aria-hidden="true"></span>
-    </div>
-
     <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between">
-      <button routerLink="/developer-mode" target="_blank" rel="noopener" class="btn btn-info flex-1 interactive-lift focus-ring" (click)="viewAsDeveloper()">Execute: Developer</button>
-      <button routerLink="/portfolio" class="btn btn-outline btn-info flex-1 interactive-lift focus-ring" (click)="viewAsNonDeveloper()">Open: Portfolio</button>
+      <button routerLink="/developer-mode" target="_blank" rel="noopener" class="btn btn-info flex-1 interactive-lift focus-ring" (click)="viewAsDeveloper()">Developer</button>
+      <button routerLink="/portfolio" class="btn btn-outline btn-info flex-1 interactive-lift focus-ring" (click)="viewAsNonDeveloper()">Portfolio</button>
     </div>
   </div>
 </div>

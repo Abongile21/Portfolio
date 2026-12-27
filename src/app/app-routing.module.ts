@@ -1,6 +1,5 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { LandingComponent } from './components/landing/landing.component';
 import { SkillsComponent } from './components/skills/skills.component';
 import { AboutComponent } from './components/about/about.component';
 import { ExperienceComponent } from './components/tutoring-experience/experience.component';
@@ -14,7 +13,7 @@ import { ResumeViewComponent } from './components/skills/resume-view/resume-view
 import { ProjectsComponent } from './components/projects/projects.component';
 
 const routes: Routes = [
-  { path: '', component: LandingComponent },
+  { path: '', component: PortfolioComponent },
   { path: 'skills', component: SkillsComponent },
   { path:'resume-view', component: ResumeViewComponent},
   { path: 'about', component: AboutComponent },
@@ -22,7 +21,6 @@ const routes: Routes = [
   { path: 'contacts', component: ContactComponent },
   { path: 'education', component: EducationComponent },
   { path: 'contact-me', component: ContactMeComponent },
-  { path: 'landing', component: LandingComponent },
   { path:'project', component:ProjectsComponent},
   { path: 'developer-mode', component: DeveloperModeComponent },
   { path: 'portfolio', component: PortfolioComponent },
