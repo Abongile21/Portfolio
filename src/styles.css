@@ -143,6 +143,86 @@ html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active {
 	color: #075985;
 }
 
+html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active {
+	border-color: transparent;
+	background: transparent;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active::after {
+	background: #0369a1;
+}
+
+html[data-theme='light'] .portfolio-shell .nav-resume {
+	color: #334155;
+}
+
+html[data-theme='light'] .portfolio-shell .menu-toggle,
+html[data-theme='light'] .portfolio-shell .mobile-nav-link {
+	color: #334155;
+}
+
+html[data-theme='light'] .hero-name-kicker {
+	color: #0369a1;
+}
+
+html[data-theme='light'] .hero-name {
+	color: #172033;
+	text-shadow: none;
+}
+
+html[data-theme='light'] .hero-role {
+	color: #075985;
+}
+
+html[data-theme='light'] .hero-description {
+	color: #475569;
+}
+
+html[data-theme='light'] .hero-secondary {
+	border-color: #bfdbfe;
+	background: #ffffff;
+	color: #075985;
+}
+
+html[data-theme='light'] .hero-secondary:hover {
+	border-color: #0369a1;
+	background: #e0f2fe;
+	color: #075985;
+}
+
+html[data-theme='light'] .welcome-message,
+html[data-theme='light'] .terminal-line,
+html[data-theme='light'] .terminal-hints,
+html[data-theme='light'] .terminal-pane,
+html[data-theme='light'] .result-container {
+	color: #334155;
+}
+
+html[data-theme='light'] .welcome-message {
+	color: #075985 !important;
+}
+
+html[data-theme='light'] [class~='text-slate-300'],
+html[data-theme='light'] [class~='text-slate-400'],
+html[data-theme='light'] [class~='text-slate-500'] {
+	color: #475569 !important;
+}
+
+html[data-theme='light'] [class~='text-base-content/75'],
+html[data-theme='light'] [class~='text-base-content/85'],
+html[data-theme='light'] [class~='text-base-content/90'] {
+	color: #334155 !important;
+}
+
+html[data-theme='light'] .education-card,
+html[data-theme='light'] .contact-detail-value,
+html[data-theme='light'] .contact-label,
+html[data-theme='light'] .experience-period,
+html[data-theme='light'] .project-description,
+html[data-theme='light'] .stack-summary {
+	color: #475569;
+}
+
 html[data-theme='light'] .portfolio-shell .portfolio-nav .btn-info.nav-link-active {
 	color: #ffffff;
 }
@@ -1077,8 +1157,8 @@ html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link {
 
 html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link:hover,
 html[data-theme='light'] .portfolio-shell .portfolio-nav .nav-link-active {
-	border-color: rgba(2, 132, 199, 0.14);
-	background: rgba(224, 242, 254, 0.78);
+	border-color: transparent;
+	background: transparent;
 	color: #075985;
 }
 
