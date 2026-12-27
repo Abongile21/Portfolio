@@ -1309,6 +1309,13 @@ html[data-theme='light'] .theme-toggle:hover {
 	color: #ffffff;
 }
 
+html[data-theme='light'] .theme-toggle::after {
+	border-color: rgba(2, 132, 199, 0.18);
+	background: rgba(255, 255, 255, 0.96);
+	color: #172033;
+	box-shadow: 0 8px 24px -14px rgba(15, 58, 91, 0.35);
+}
+
 @layer utilities {
 	.interactive {
 		@apply transition-all duration-300 ease-out;

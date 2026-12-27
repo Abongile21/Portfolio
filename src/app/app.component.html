@@ -3,23 +3,24 @@
   type="button"
   class="theme-toggle"
   (click)="toggleDarkMode()"
+  [attr.data-mode]="darkMode ? 'Dark mode' : 'Light mode'"
   [attr.aria-label]="darkMode ? 'Switch to light mode' : 'Switch to dark mode'"
   [attr.title]="darkMode ? 'Switch to light mode' : 'Switch to dark mode'">
   @if (darkMode) {
   <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <circle cx="12" cy="12" r="4"></circle>
-    <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+    <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
   </svg>
   } @else {
   <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
   </svg>
   }
 </button>
 
 @if (showThemeNotice) {
 <div class="theme-notice" role="status" aria-live="polite">
-  <span class="theme-notice-icon" aria-hidden="true">{{ darkMode ? '☀' : '☾' }}</span>
+  <span class="theme-notice-icon" aria-hidden="true">{{ darkMode ? '☾' : '☀' }}</span>
   <div>
     <strong>{{ darkMode ? 'Dark mode' : 'Light mode' }}</strong>
     <span>Appearance preference saved</span>
