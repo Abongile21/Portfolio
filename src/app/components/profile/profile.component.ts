@@ -1,6 +1,7 @@
 // profile.component.ts
 import { Component, ElementRef, OnDestroy, OnInit } from '@angular/core';
 import { ResumeDataService } from '../../Services/resumedata.service';
+import { InteractionSoundService } from '../../Services/interaction-sound.service';
 
 @Component({
   selector: 'app-profile',
@@ -16,7 +17,8 @@ export class ProfileComponent implements OnInit, OnDestroy {
 
   constructor(
     private resumeDataService: ResumeDataService,
-    private elementRef: ElementRef
+    private elementRef: ElementRef,
+    private interactionSound: InteractionSoundService
   ) { }
 
   ngOnInit(): void {
@@ -34,6 +36,7 @@ export class ProfileComponent implements OnInit, OnDestroy {
   }
 
   scrollToSection(sectionId: string): void {
+    this.interactionSound.play();
     const portfolio = this.elementRef.nativeElement.closest('.portfolio-shell');
     portfolio?.querySelector(`#${sectionId}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }

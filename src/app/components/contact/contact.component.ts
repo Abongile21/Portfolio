@@ -1,6 +1,7 @@
 // contact.component.ts
 import { Component, OnInit } from '@angular/core';
 import { ResumeDataService } from '../../Services/resumedata.service';
+import { InteractionSoundService } from '../../Services/interaction-sound.service';
 
 @Component({
   selector: 'app-contact',
@@ -11,9 +12,16 @@ import { ResumeDataService } from '../../Services/resumedata.service';
 export class ContactComponent implements OnInit {
   contact: any;
 
-  constructor(private resumeDataService: ResumeDataService) { }
+  constructor(
+    private resumeDataService: ResumeDataService,
+    private interactionSound: InteractionSoundService
+  ) { }
 
   ngOnInit(): void {
     this.contact = this.resumeDataService.getResumeData().contact;
+  }
+
+  playInteractionSound(): void {
+    this.interactionSound.play();
   }
 }

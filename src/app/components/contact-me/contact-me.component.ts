@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { NgForm } from '@angular/forms';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
+import { InteractionSoundService } from '../../Services/interaction-sound.service';
 
 @Component({
   selector: 'app-contact-me',
@@ -13,7 +14,14 @@ export class ContactMeComponent {
   submittedName = '';
   submittedEmail = '';
   
-  constructor(private http: HttpClient) {}
+  constructor(
+    private http: HttpClient,
+    private interactionSound: InteractionSoundService
+  ) {}
+
+  playInteractionSound(): void {
+    this.interactionSound.play();
+  }
   
   submitForm(form: NgForm): void {
     if (form.valid && !this.isSubmitting) {

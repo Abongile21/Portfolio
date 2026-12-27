@@ -1,6 +1,7 @@
 import { Component, OnInit, HostListener } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { Router } from '@angular/router';
+import { InteractionSoundService } from '../../../Services/interaction-sound.service';
 
 @Component({
   selector: 'app-resume-view',
@@ -21,13 +22,18 @@ export class ResumeViewComponent implements OnInit {
 
   constructor(
     private router: Router,
-    private sanitizer: DomSanitizer
+    private sanitizer: DomSanitizer,
+    private interactionSound: InteractionSoundService
   ) {
     this.pdfSrc = this.sanitizer.bypassSecurityTrustResourceUrl('assets/Abongile_Nyakatya_Resume.pdf');
   }
 
   ngOnInit(): void {
     this.updateZoomDisplay();
+  }
+
+  playInteractionSound(): void {
+    this.interactionSound.play();
   }
 
   zoomIn(): void {
