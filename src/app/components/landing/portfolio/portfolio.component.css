@@ -37,33 +37,50 @@
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  padding: 0.2rem 0.35rem 0.2rem 0.2rem;
   border: 0;
+  border-radius: 999px;
   background: transparent;
   color: #e5f1ff;
   text-decoration: none;
   cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.brand-mark:hover {
+  background: rgba(56, 189, 248, 0.07);
+  color: #f0f9ff;
 }
 
 .brand-monogram {
   display: grid;
-  width: 2.35rem;
-  height: 2.35rem;
+  width: 2.3rem;
+  height: 2.3rem;
   place-items: center;
   border: 1px solid rgba(125, 211, 252, 0.38);
-  border-radius: 0.65rem;
+  border-radius: 50%;
   background: linear-gradient(145deg, rgba(14, 165, 233, 0.28), rgba(15, 23, 42, 0.82));
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 rgba(224, 242, 254, 0.08);
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.brand-mark:hover .brand-monogram {
+  border-color: rgba(125, 211, 252, 0.72);
+  box-shadow: 0 8px 20px -12px rgba(56, 189, 248, 0.9), inset 0 1px 0 rgba(224, 242, 254, 0.12);
+  transform: translateY(-1px);
 }
 
 .brand-name {
   white-space: nowrap;
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
 .brand-name span {

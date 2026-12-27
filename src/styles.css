@@ -1169,7 +1169,27 @@ html[data-theme='light'] .portfolio-shell .nav-status {
 
 html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-mark {
 	border-color: #bfdbfe;
-	background: linear-gradient(145deg, #dbeafe, #eff6ff);
+	background: transparent;
+	color: #075985;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-monogram {
+	border-color: #93c5fd;
+	background: linear-gradient(145deg, #e0f2fe, #dbeafe);
+	color: #075985;
+	box-shadow: 0 8px 18px -14px rgba(3, 105, 161, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-name {
+	color: #172033;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-name span {
+	color: #0284c7;
+}
+
+html[data-theme='light'] .portfolio-shell .portfolio-nav .brand-home:hover {
+	background: #e0f2fe;
 	color: #075985;
 }
 
